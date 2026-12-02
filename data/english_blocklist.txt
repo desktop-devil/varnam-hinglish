@@ -1,0 +1,8 @@
+# English words intentionally NOT transliterated, to preserve the Hindi meaning:
+#   tab -> तब (then)      bad -> बाद (after)   hat -> हट (move away)
+#   door -> दूर (far)     nice -> नीचे (down)
+tab
+bad
+hat
+door
+nice
